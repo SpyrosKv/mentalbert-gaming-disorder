@@ -1,6 +1,6 @@
 # Mapping Disordered Gaming — R2 computational materials
 
-Companion source code and **aggregate, non-identifying** findings for the research manuscript **“Mapping Disordered Gaming: Semantic Patterns and Domain-Specific Language Model Classification”** (Digital Health; manuscript DHJ-26-2664.R2).
+Companion source code and **aggregate, non-identifying** findings for the research manuscript **“Identifying First-Person Accounts of Gaming-Related Problems on Reddit: Semantic Representations and a Comparison of MentalBERT with Lexical Approaches”** (Digital Health; manuscript DHJ-26-2664.R2).
 
 ## Contents
 
