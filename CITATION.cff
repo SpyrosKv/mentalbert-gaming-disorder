@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the verified software release and accompanying research article."
-title: "Mapping Disordered Gaming: Semantic Patterns and Domain-Specific Language Model Classification — R2 computational code"
+title: "Identifying First-Person Accounts of Gaming-Related Problems on Reddit: Semantic Representations and a Comparison of MentalBERT with Lexical Approaches"
 type: software
 authors:
   - family-names: Kavvadias
